@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ru" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        
+        <link rel="shortcut icon" href="../img/favicon.ico">
+        <title>Лабораторная работа №2 - Лабораторные работы по Web-программированию</title>
+        <link href="../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="..">Лабораторные работы по Web-программированию</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href=".." class="nav-link">Главная</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle active" aria-current="page" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Лабораторные работы</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../laboratory_work_1/" class="dropdown-item">Лабораторная работа №1</a>
+</li>
+                                    
+<li>
+    <a href="./" class="dropdown-item active" aria-current="page">Лабораторная работа №2</a>
+</li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="../laboratory_work_1/" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" class="nav-link disabled">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="https://github.com/hideomiamoto/ITMO_ICT_WebDevelopment_2026-2027/edit/main/students/k3340/laboratory_works/Sukhovarov_Maxim/docs/laboratory_work_2/index.md" class="nav-link">Edit on hideomiamoto/ITMO_ICT_WebDevelopment_2026-2027
+                                    </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#no-2-django" class="nav-link">Лабораторная работа № 2. Реализация сайта средствами Django</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#_1" class="nav-link">Цель работы</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_2" class="nav-link">Задание</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#1" class="nav-link">1. Модель данных</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#2" class="nav-link">2. Просмотр гонок, участников и результатов</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#3" class="nav-link">3. Регистрация и авторизация пользователей</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#4" class="nav-link">4. Регистрация гонщиков и управление заявками</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#5" class="nav-link">5. Добавление комментариев</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#6-django-admin" class="nav-link">6. Внесение результатов через Django Admin</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#7" class="nav-link">7. Проверка работы</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_3" class="nav-link">Запуск проекта</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_4" class="nav-link">Вывод</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="no-2-django">Лабораторная работа № 2. Реализация сайта средствами Django</h1>
+<p><strong>Выполнил:</strong> Суховаров Максим, K3340<br>
+<strong>Вариант № 6:</strong> Табло победителей автогонок.</p>
+<h2 id="_1">Цель работы</h2>
+<p>Освоить разработку веб-приложений с использованием Django, взаимодействие с базой данных PostgreSQL, создание пользовательских форм и административного интерфейса.</p>
+<h2 id="_2">Задание</h2>
+<p>Разработать сервис для просмотра автогонок, регистрации участников и публикации результатов заездов. Реализовать регистрацию пользователей, редактирование и удаление собственных заявок, комментарии с рейтингом от 1 до 10 и управление результатами через Django Admin.</p>
+<h2 id="1">1. Модель данных</h2>
+<p>Проект RaceBoard реализован средствами Django, PostgreSQL и Django ORM. В базе данных хранится информация о гонках, участниках, результатах и комментариях. Используется стандартная модель пользователя Django.</p>
+<ul>
+<li><strong>Race</strong> — название, дата, место, дисциплина, описание и статус гонки.</li>
+<li><strong>Registration</strong> — гонка, владелец заявки, ФИО участника, команда, автомобиль, биография, опыт и класс.</li>
+<li><strong>Result</strong> — участник, номер и дата заезда, время, место и примечание.</li>
+<li><strong>Comment</strong> — гонка, автор, дата заезда, текст, тип комментария и рейтинг.</li>
+</ul>
+<p>Одна гонка может включать несколько заявок и комментариев, одна заявка — несколько результатов заездов. В моделях предусмотрены ограничения для уникальности заявок и результатов, проверки времени, места и рейтинга.</p>
+<p>Код: <code>racing/models.py</code>, <code>racing/migrations/0001_initial.py</code>.</p>
+<p><img alt="ER-диаграмма" src="images/er_model.png" /></p>
+<h2 id="2">2. Просмотр гонок, участников и результатов</h2>
+<p>Посетители могут просматривать главную страницу, каталог гонок, каталог гонщиков и таблицу результатов выбранной гонки. В каталоге реализованы поиск, фильтры и пагинация. Для каждого участника отображаются ФИО, команда, автомобиль, биография, опыт и класс.</p>
+<p>Код: <code>racing/views.py</code>, <code>racing/urls.py</code>, шаблоны <code>templates/racing/</code>.</p>
+<p><strong>Главная страница</strong></p>
+<p><img alt="Главная страница" src="images/01_home.jpg" /></p>
+<p><strong>Каталог гонок</strong></p>
+<p><img alt="Каталог гонок" src="images/02_catalog.jpg" /></p>
+<p><strong>Пагинация</strong></p>
+<p><img alt="Вторая страница каталога" src="images/03_pagination.jpg" /></p>
+<p><strong>Каталог гонщиков</strong></p>
+<p><img alt="Каталог гонщиков" src="images/04_drivers.jpg" /></p>
+<p><strong>Страница гонки</strong></p>
+<p><img alt="Страница гонки" src="images/05_race_detail.jpg" /></p>
+<p><strong>Таблица результатов выбранной гонки</strong></p>
+<p><img alt="Результаты гонки" src="images/06_results.jpg" /></p>
+<h2 id="3">3. Регистрация и авторизация пользователей</h2>
+<p>Регистрация реализована на основе стандартной формы Django <code>UserCreationForm</code>. После входа пользователь получает доступ к личному кабинету, подаче заявок и публикации комментариев.</p>
+<p>Код: <code>config/urls.py</code>, <code>racing/views.py</code>, <code>templates/registration/</code>.</p>
+<p><strong>Регистрация пользователя</strong></p>
+<p><img alt="Создание аккаунта" src="images/07_signup.jpg" /></p>
+<p><strong>Вход в учётную запись</strong></p>
+<p><img alt="Авторизация" src="images/08_login.jpg" /></p>
+<h2 id="4">4. Регистрация гонщиков и управление заявками</h2>
+<p>Авторизованный пользователь может зарегистрировать гонщика на открытую гонку. Форма содержит сведения об участнике и его автомобиле. Созданные заявки отображаются в личном кабинете, где доступны редактирование и удаление.</p>
+<p>В контрольном сценарии создана заявка Даниила Лебедева, название команды изменено на North Racing Team. Отдельная временная заявка создана и удалена. При попытке изменить чужую заявку доступ запрещается на сервере.</p>
+<p>Код: <code>racing/forms.py</code>, <code>racing/views.py</code>.</p>
+<p><strong>Регистрация гонщика</strong></p>
+<p><img alt="Форма заявки" src="images/09_driver_registration.jpg" /></p>
+<p><strong>Личный кабинет</strong></p>
+<p><img alt="Личный кабинет" src="images/10_profile.jpg" /></p>
+<p><strong>Редактирование заявки</strong></p>
+<p><img alt="Редактирование заявки" src="images/11_edit.jpg" /></p>
+<p><strong>Подтверждение удаления</strong></p>
+<p><img alt="Удаление заявки" src="images/12_delete.jpg" /></p>
+<h2 id="5">5. Добавление комментариев</h2>
+<p>Авторизованный пользователь может указать дату заезда, тип комментария, текст и рейтинг от 1 до 10. Автор определяется по текущей учётной записи. После сохранения комментарий отображается на странице гонки. В примере опубликован отзыв с рейтингом 9.</p>
+<p>Код: <code>racing/forms.py</code>, <code>racing/views.py</code>.</p>
+<p><img alt="Комментарии и форма добавления отзыва" src="images/13_comments.jpg" /></p>
+<h2 id="6-django-admin">6. Внесение результатов через Django Admin</h2>
+<p>Администратор управляет гонками, заявками, результатами и комментариями. Для зарегистрированного гонщика Даниила Лебедева внесён результат: первый заезд, время 84,531 секунды, первое место. После сохранения новая запись отображается в административном списке и публичном табло со временем в формате 01:24.531.</p>
+<p>Код: <code>racing/admin.py</code>, <code>racing/models.py</code>, <code>templates/racing/result_table.html</code>.</p>
+<p><strong>Административная панель</strong></p>
+<p><img alt="Административный интерфейс" src="images/14_admin.jpg" /></p>
+<p><strong>Добавление результата</strong></p>
+<p><img alt="Форма результата заезда" src="images/15_admin_result_form.jpg" /></p>
+<p><strong>Сохранённый результат</strong></p>
+<p><img alt="Результат сохранён" src="images/16_admin_result_saved.jpg" /></p>
+<p><strong>Публичное табло после сохранения</strong></p>
+<p><img alt="Новый результат в таблице" src="images/17_result_published.jpg" /></p>
+<h2 id="7">7. Проверка работы</h2>
+<p>Проверка выполнена в отдельной учебной среде с Python 3.12.16, Django 5.2.20 и PostgreSQL 16.2. Миграции успешно применены, загружены 8 гонок, 22 заявки, 24 результата и 3 комментария. Все 11 функциональных тестов проверочной копии прошли успешно.</p>
+<p>Проверены регистрация пользователя, создание и изменение собственной заявки, удаление, защита чужих заявок, проверка рейтинга, административное добавление результатов, поиск и пагинация. Сохранение изменений подтверждено запросами к PostgreSQL. Скриншоты получены при реальном запуске сервиса с демонстрационными данными.</p>
+<h2 id="_3">Запуск проекта</h2>
+<p>Для запуска требуется Python и работающий PostgreSQL. В новой базе под учётной записью администратора PostgreSQL можно создать роль и базу:</p>
+<pre><code class="language-sql">CREATE ROLE raceboard LOGIN;
+\password raceboard
+CREATE DATABASE raceboard OWNER raceboard;
+</code></pre>
+<p>Команды запуска из папки <code>RaceBoard</code>:</p>
+<pre><code class="language-bash">python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+export PGDATABASE=raceboard
+export PGUSER=raceboard
+export PGHOST=127.0.0.1
+export PGPORT=5432
+read -s PGPASSWORD
+export PGPASSWORD
+python manage.py migrate
+python manage.py loaddata demo
+python manage.py createsuperuser
+python manage.py runserver
+</code></pre>
+<p>Демонстрационные данные загружаются один раз на пустой базе. Сайт доступен по адресу http://127.0.0.1:8000/, административный интерфейс — http://127.0.0.1:8000/admin/.</p>
+<p>Для отдельного проекта практических работ 2.1–2.3 используется база и роль <code>car_registry</code>. Установка зависимостей выполняется в папке <code>simple_django_web_project</code> (Python 3.13); команды Django — в её подкаталоге <code>django_project_sukhovarov</code>. Остальные шаги аналогичны с параметрами своей базы данных.</p>
+<h2 id="_4">Вывод</h2>
+<p>Разработан веб-сервис RaceBoard, реализующий все функции варианта № 6. Освоены работа с моделями и связями Django ORM, подключение PostgreSQL, создание форм, аутентификация, разграничение доступа и управление данными через Django Admin.</p></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>
